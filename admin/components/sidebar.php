@@ -23,9 +23,9 @@
                <span class="nav-icon"><i class="bi bi-person-plus"></i></span>
                <span class="nav-text">Hero</span>
            </a>
-           <a class="nav-link" href="index.php?page=portofolio" aria-current="page">
+           <a class="nav-link" href="index.php?page=portfolio" aria-current="page">
                <span class="nav-icon"><i class="bi bi-person-badge"></i></span>
-               <span class="nav-text">Portofolio</span>
+               <span class="nav-text">Portfolio</span>
            </a>
            <a class="nav-link" href="index.php?page=contact" aria-current="page">
                <span class="nav-icon"><i class="bi bi-bar-chart-line"></i></span>

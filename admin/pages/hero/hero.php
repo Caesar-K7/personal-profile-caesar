@@ -24,58 +24,30 @@
           <tr>
             <th>No</th>
             <th>Nama Lengkap</th>
-            <th>Customer</th>
-            <th>Status</th>
-            <th>Amount</th>
-            <th>Date</th>
+            <th>Gambar</th>
             <th class="text-end">Action</th>
           </tr>
         </thead>
         <tbody>
+          <?php 
+          
+          $i = 1;
+          $data = mysqli_query($conn,"SELECT * FROM hero_section");
+          while($row= mysqli_fetch_assoc($data)){
+          ?>
           <tr>
-            <td class="fw-semibold">#HMD-2048</td>
-            <td>
-              <div class="table-media"><img class="product-thumb" src="../assets/images/ecommerce/product-1.jpg" alt="Wireless Headset"><span>Wireless Headset</span></div>
+            <td><?= $i++; ?></td>
+            <td><?= $row['nama_lengkap']; ?></td>
+            <td><?= $row['gambar']; ?></td>
+            <td class="d-flex justify-content-center">
+              <a class="btn btn-warning btn-sm" href="index.php?page=hero-update&id=<?= $row['id']; ?>"><i class="bi bi-pencil"></i></a>
+              <form action="" method="post" onsubmit="return confirm ('Yakin ingin menghapus data ini?')">
+                <input type="hidden" name="id" value="<?= $row['id'] ?>">
+                <button type="submit" name="hapus" class="btn btn-danger btn-sm ms-2"><i class="bi bi-trash"></i></button>
+              </form>
             </td>
-            <td>Sarah Ahmed</td>
-            <td><span class="badge text-bg-success">Paid</span></td>
-            <td>$1,240</td>
-            <td>May 6, 2026</td>
-            <td class="text-end"><button class="btn btn-light btn-sm" type="button">View</button></td>
           </tr>
-          <tr>
-            <td class="fw-semibold">#HMD-2047</td>
-            <td>
-              <div class="table-media"><img class="product-thumb" src="../assets/images/ecommerce/product-2.jpg" alt="Smart Watch"><span>Smart Watch</span></div>
-            </td>
-            <td>Rafi Khan</td>
-            <td><span class="badge text-bg-warning">Pending</span></td>
-            <td>$860</td>
-            <td>May 5, 2026</td>
-            <td class="text-end"><button class="btn btn-light btn-sm" type="button">View</button></td>
-          </tr>
-          <tr>
-            <td class="fw-semibold">#HMD-2046</td>
-            <td>
-              <div class="table-media"><img class="product-thumb" src="../assets/images/ecommerce/product-3.jpg" alt="Desk Lamp"><span>Desk Lamp</span></div>
-            </td>
-            <td>Nadia Islam</td>
-            <td><span class="badge text-bg-info">Shipped</span></td>
-            <td>$430</td>
-            <td>May 3, 2026</td>
-            <td class="text-end"><button class="btn btn-light btn-sm" type="button">View</button></td>
-          </tr>
-          <tr>
-            <td class="fw-semibold">#HMD-2045</td>
-            <td>
-              <div class="table-media"><img class="product-thumb" src="../assets/images/ecommerce/product-4.jpg" alt="Travel Backpack"><span>Travel Backpack</span></div>
-            </td>
-            <td>Mina Torres</td>
-            <td><span class="badge text-bg-danger">Failed</span></td>
-            <td>$220</td>
-            <td>May 2, 2026</td>
-            <td class="text-end"><button class="btn btn-light btn-sm" type="button">View</button></td>
-          </tr>
+          <?php } ?>
         </tbody>
       </table>
     </div>
