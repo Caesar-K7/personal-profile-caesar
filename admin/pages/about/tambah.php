@@ -8,5 +8,29 @@
         <p class="text-muted mb-0">Form penambahan data untuk about section</p>
       </div>
     </div>
-    <a class="btn btn-primary btn-md" href="index.php?page=about-tambah">Tambah Data</a>
+    <a class="btn btn-primary btn-md" href="index.php?page=about">Kembali</a>
   </div>
+  <form action="" method="post" class="panel needs-validation" enctype="multipart/form-data">
+    <div class="row g-3">
+      <div class="col-md-12">
+        <label for="judul" class="form-label">Judul</label>
+        <input class="form-control" type="text" name="judul" id="judul" required>
+        <div class="invalid-feedback">Judul wajib diisi.</div>
+      </div>
+      <div class="col-md-12">
+        <label for="gambar" class="form-label">Gambar About</label>
+        <input class="form-control" type="file" name="gambar" id="gambar" required>
+        <div class="invalid-feedback">Gambar wajib diinput.</div>
+      </div>
+      <div class="col-md-12">
+        <label for="deskripsi" class="form-label">Deskripsi</label>
+        <input class="form-control" type="text" name="deskripsi" id="deskripsi" required>
+        <div class="invalid-feedback">Deskripsi wajib diinput.</div>
+      </div>
+    </div>
+    <div class="d-flex justify-content-end mt-4">
+      <button class="btn btn-primary" type="submit" name="submit">
+        <i class="bi bi-send" aria-hidden="true"></i> Submit Form
+      </button>
+    </div>
+  </form>
