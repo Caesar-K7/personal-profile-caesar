@@ -10,6 +10,22 @@
     </div>
   </div>
   <div class="col-12">
+    <?php
+    require 'function/PortfolioFunction.php';
+
+    if (isset($_POST['submit'])) {
+      if (tambah($_POST) > 0) {
+        echo "<script>
+      alert('Data berhasil ditambahkan!');
+      document.location.href='index.php?page=portfolio';
+      </script>";
+      } else {
+        echo "<script>
+            alert('Data gagal ditambahkan!');
+      </script>";
+      }
+    }
+    ?>
     <form action="" method="post" class="panel needs-validation" enctype="multipart/form-data" novalidate>
       <div class="panel-header">
         <div>

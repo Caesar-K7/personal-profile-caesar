@@ -30,17 +30,25 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
-            <td class="fw-semibold">#HMD-2048</td>
-            <td>
-              <div class="table-media"><img class="product-thumb" src="../assets/images/ecommerce/product-1.jpg" alt="Wireless Headset"><span>Wireless Headset</span></div>
-            </td>
-            <td>Sarah Ahmed</td>
-            <td><span class="badge text-bg-success">Paid</span></td>
-            <td>$1,240</td>
-            <td>May 6, 2026</td>
-            <td class="text-end"><button class="btn btn-light btn-sm" type="button">View</button></td>
-          </tr>
+          <?php
+          $i = 1;
+          $data = mysqli_query($conn, "SELECT * FROM about_section");
+          while ($row = mysqli_fetch_assoc($data)) {
+          ?>
+            <tr>
+              <td><?= $i++; ?></td>
+              <td><?= $row['judul']; ?></td>
+              <td><?= $row['gambar']; ?></td>
+              <td><?= $row['deskripsi']; ?></td>
+              <td class="d-flex justify-content-center">
+                <a class="btn btn-warning btn-sm" href="index.php?page=about-update&id=<?= $row['id']; ?>"><i class="bi bi-pencil"></i></a>
+                <form action="" method="post" onsubmit="return confirm ('Yakin ingin menghapus data ini?')">
+                  <input type="hidden" name="id" value="<?= $row['id'] ?>">
+                  <button type="submit" name="hapus" class="btn btn-danger btn-sm ms-2"><i class="bi bi-trash"></i></button>
+                </form>
+              </td>
+            </tr>
+          <?php } ?>
         </tbody>
       </table>
     </div>

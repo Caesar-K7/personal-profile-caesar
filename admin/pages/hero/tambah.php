@@ -10,6 +10,24 @@
     </div>
     <a class="btn btn-primary btn-md" href="index.php?page=hero">Kembali</a>
   </div>
+
+  <?php
+  require 'function/HeroFunction.php';
+
+  if (isset($_POST['submit'])) {
+    if (tambah($_POST) > 0) {
+      echo "<script>
+      alert('Data berhasil ditambahkan!');
+      document.location.href='index.php?page=hero';
+      </script>";
+    } else {
+      echo "<script>
+            alert('Data gagal ditambahkan!');
+      </script>";
+    }
+  }
+  ?>
+
   <form action="" method="post" class="panel needs-validation" enctype="multipart/form-data">
     <div class="row g-3">
       <div class="col-md-12">
