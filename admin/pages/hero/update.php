@@ -3,9 +3,9 @@
     <div class="page-heading-copy">
       <span class="page-icon"><i class="bi bi-table" aria-hidden="true"></i></span>
       <div>
-        <p class="eyebrow mb-1">Tambah Data</p>
+        <p class="eyebrow mb-1">Edit Data</p>
         <h1 class="h3 mb-1">Hero Section</h1>
-        <p class="text-muted mb-0">Form penambahan data untuk hero section</p>
+        <p class="text-muted mb-0">Form edit data untuk hero section</p>
       </div>
     </div>
     <a class="btn btn-primary btn-md" href="index.php?page=hero">Kembali</a>

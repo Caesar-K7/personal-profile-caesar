@@ -35,11 +35,17 @@
           case 'about-tambah':
             include 'pages/about/tambah.php';
             break;
+          case 'about-update':
+            include 'pages/about/update.php';
+            break;
           case 'portfolio':
             include 'pages/portfolio/portfolio.php';
             break;
           case 'portfolio-tambah':
             include 'pages/portfolio/tambah.php';
+            break;
+          case 'portfolio-update':
+            include 'pages/portfolio/update.php';
             break;
           case 'contact':
             include 'pages/contact/contact.php';

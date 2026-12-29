@@ -41,7 +41,7 @@
               <td><?= $row['gambar']; ?></td>
               <td><?= $row['deskripsi']; ?></td>
               <td class="d-flex justify-content-center">
-                <a class="btn btn-warning btn-sm" href="index.php?page=about-update&id=<?= $row['id']; ?>"><i class="bi bi-pencil"></i></a>
+                <a class="btn btn-warning btn-sm" href="index.php?page=portfolio-update&id=<?= $row['id']; ?>"><i class="bi bi-pencil"></i></a>
                 <form action="" method="post" onsubmit="return confirm ('Yakin ingin menghapus data ini?')">
                   <input type="hidden" name="id" value="<?= $row['id'] ?>">
                   <button type="submit" name="hapus" class="btn btn-danger btn-sm ms-2"><i class="bi bi-trash"></i></button>

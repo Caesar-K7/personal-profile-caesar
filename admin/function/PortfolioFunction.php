@@ -54,3 +54,34 @@ function uploadGambar()
 
     return $namaFileBaru;
 }
+
+function update($portfolio)
+{
+    global $conn;
+    $id = $portfolio['id'];
+    $judul = htmlspecialchars($portfolio['judul']);
+    $gambarlama = htmlspecialchars($portfolio['gambarlama']);
+    $deskripsi = htmlspecialchars($portfolio['deskripsi']);
+    if ($_FILES['gambar']['error']) {
+        $gambar = $gambarlama;
+    } else {
+        $gambar = uploadGambar();
+        if (!$gambar) {
+            return false;
+        }
+
+
+        $pathGambarLama = __DIR__ . '../asset/portfolio/' . $gambarlama;
+
+        if (FILE_exists($pathGambarLama) && is_file($pathGambarLama)) {
+            unlink($pathGambarLama);
+        }
+    }
+
+    // query SQL untuk tambah data
+    $query = "UPDATE portfolio_section SET judul = '$judul', deskripsi = '$deskripsi', gambar = '$gambar' WHERE id = $id ";
+
+    mysqli_query($conn, $query);
+
+    return mysqli_affected_rows($conn);
+}
