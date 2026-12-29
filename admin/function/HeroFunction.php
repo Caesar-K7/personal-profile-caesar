@@ -53,3 +53,33 @@ function uploadGambar()
 
     return $namaFileBaru;
 }
+
+function update($hero)
+{
+    global $conn;
+    $id = $hero['id'];
+    $nama_lengkap = htmlspecialchars($hero['nama_lengkap']);
+    $gambarlama = htmlspecialchars($hero['gambarlama']);
+    if ($_FILES['gambar']['error']) {
+        $gambar = $gambarlama;
+    } else {
+        $gambar = uploadGambar();
+        if (!$gambar) {
+            return false;
+        }
+    
+
+    $pathGambarLama = __DIR__ . '../asset/hero/' . $gambarlama;
+
+    if(FILE_exists($pathGambarLama) && is_file($pathGambarLama)){
+        unlink($pathGambarLama);
+    }
+}
+
+    // query SQL untuk tambah data
+    $query = "UPDATE hero_section SET nama_lengkap = '$nama_lengkap', gambar = '$gambar' WHERE id = $id ";
+
+    mysqli_query($conn, $query);
+
+    return mysqli_affected_rows($conn);
+}

@@ -10,10 +10,10 @@
                         <img src="assets/img/profile-img.jpg" class="img-fluid" alt="">
                     </div>
                     <div class="col-lg-7 about-info">
-                        <p><strong>Name: </strong> <span>Morgan Freeman</span></p>
-                        <p><strong>Profile: </strong> <span>full stack developer</span></p>
-                        <p><strong>Email: </strong> <span>contact@example.com</span></p>
-                        <p><strong>Phone: </strong> <span>(617) 557-0089</span></p>
+                        <p><strong>Name: </strong> <span>Caesar Pandu Abdul Ganni</span></p>
+                        <p><strong>Profile: </strong> <span>Developer</span></p>
+                        <p><strong>Email: </strong> <span>caesar.pandu33@smk.belajar.id</span></p>
+                        <p><strong>Phone: </strong> <span>+62 895 3254 31123</span></p>
                     </div>
                 </div>
 
@@ -21,37 +21,8 @@
 
                     <h5>Skills</h5>
 
-                    <div class="progress">
-                        <span class="skill"><span>HTML</span> <i class="val">100%</i></span>
-                        <div class="progress-bar-wrap">
-                            <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0"
-                                aria-valuemax="100"></div>
-                        </div>
-                    </div><!-- End Skills Item -->
 
-                    <div class="progress">
-                        <span class="skill"><span>CSS</span> <i class="val">90%</i></span>
-                        <div class="progress-bar-wrap">
-                            <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0"
-                                aria-valuemax="100"></div>
-                        </div>
-                    </div><!-- End Skills Item -->
 
-                    <div class="progress">
-                        <span class="skill"><span>JavaScript</span> <i class="val">75%</i></span>
-                        <div class="progress-bar-wrap">
-                            <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0"
-                                aria-valuemax="100"></div>
-                        </div>
-                    </div><!-- End Skills Item -->
-
-                    <div class="progress">
-                        <span class="skill"><span>Photoshop</span> <i class="val">55%</i></span>
-                        <div class="progress-bar-wrap">
-                            <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0"
-                                aria-valuemax="100"></div>
-                        </div>
-                    </div><!-- End Skills Item -->
 
                 </div>
             </div>
@@ -60,25 +31,16 @@
                 <div class="about-me">
                     <h4>About me</h4>
                     <p>
-                        Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Curabitur arcu
-                        erat,
-                        accumsan id
-                        imperdiet et, porttitor
-                        at sem. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Nulla
-                        porttitor accumsan tincidunt.
+                        Saya Caesar Pandu Abdul Ganni, berasal dari Temanggung, dan merupakan
+                        seorang pelajar dari SMK Negeri Tembarak yang duduk dibangku kelas 12
                     </p>
                     <p>
-                        Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a. Vivamus suscipit tortor
-                        eget felis
-                        porttitor volutpat. Vestibulum
-                        ac diam sit amet quam vehicula elementum sed sit amet dui. porttitor at sem.
+                        Saya bergerak dibidang IT, khususnya dalam jurusan Software Engineering, 
+                        meskipun masih seorang pelajar saya dapat membuat beberapa proyek baik menggunakan framework ataupun tidak
                     </p>
                     <p>
-                        Nulla porttitor accumsan tincidunt. Quisque velit nisi, pretium ut lacinia in,
-                        elementum
-                        id enim.
-                        Nulla porttitor accumsan
-                        tincidunt. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.
+                        Kedepannya, saya memiliki pandangan untuk mendalami bidang ini,
+                        tetapi saya juga bersedia untuk selalu belajar hal baru
                     </p>
                 </div>
             </div>

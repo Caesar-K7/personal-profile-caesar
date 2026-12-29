@@ -13,12 +13,12 @@
 
         <!-- Hero Section -->
         <?php  include 'visitor/pages/hero.php'?>
+        
         <!-- About Section -->
         <?php include 'visitor/pages/about.php' ?>
 
         <!-- Resume Section -->
         <?php include 'visitor/pages/resume.php' ?>
-
 
         <!-- Portfolio Section -->
         <?php include 'visitor/pages/portofolio.php'?>

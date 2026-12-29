@@ -26,6 +26,9 @@
           case 'hero-tambah':
             include 'pages/hero/tambah.php';
             break;
+          case 'hero-update':
+            include 'pages/hero/update.php';
+            break;
           case 'about':
             include 'pages/about/about.php';
             break;
