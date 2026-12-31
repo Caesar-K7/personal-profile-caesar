@@ -1,3 +1,17 @@
+<?php
+require_once 'function/HeroFunction.php';
+
+if(isset($_POST['hapus'])){
+  $id = $_POST['id'];
+  if(delete($id) > 0){
+    echo "<script>alert('Data berhasil dihapus');
+                  document.location.href = 'index.php?page=hero';
+          </script>";
+  } else {
+    echo "<script>alert('Data gagal dihapus')</script>";
+  }
+}
+?>
 <div class="container-fluid px-3 px-lg-4 py-4">
   <div class="page-heading">
     <div class="page-heading-copy">

@@ -42,7 +42,7 @@
         <input class="form-control" type="text" name="nama_lengkap" id="nama_lengkap" value="<?= $data['nama_lengkap'] ?>">
         <div class="invalid-feedback">Nama lengkap wajib diisi.</div>
       </div>
-      <img src="asset/hero/<?= $data['gambar'] ?>" alt="<?= $data['gambar'] ?>" style="width: 200px; height: auto;">
+      <img src="../asset/hero/<?= $data['gambar'] ?>" alt="<?= $data['gambar'] ?>" style="width: 200px; height: auto;">
       <div class="col-md-12">
         <label for="gambar" class="form-label">Gambar Hero</label>
         <input class="form-control" type="file" name="gambar" id="gambar">

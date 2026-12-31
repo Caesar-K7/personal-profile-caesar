@@ -58,7 +58,7 @@ function uploadGambar()
 function update($about)
 {
     global $conn;
-    $id = $about['id'];
+    $id = $_GET['id'];
     $judul = htmlspecialchars($about['judul']);
     $gambarlama = htmlspecialchars($about['gambarlama']);
     $deskripsi = htmlspecialchars($about['des$deskripsi']);
@@ -71,9 +71,9 @@ function update($about)
         }
     
 
-    $pathGambarLama = __DIR__ . '../asset/about/' . $gambarlama;
+    $pathGambarLama = __DIR__ . '/../../asset/about/' . $gambarlama;
 
-    if(FILE_exists($pathGambarLama) && is_file($pathGambarLama)){
+    if(file_exists($pathGambarLama) && is_file($pathGambarLama)){
         unlink($pathGambarLama);
     }
 }
@@ -84,4 +84,24 @@ function update($about)
     mysqli_query($conn, $query);
 
     return mysqli_affected_rows($conn);
+}
+
+function delete ($id){
+    global $conn;
+    $idHapus = htmlspecialchars($id);
+
+    // Ambil data gambar dari database
+    $result = mysqli_query($conn, "SELECT * FROM about_section WHERE id = '$idHapus'");
+    $about = mysqli_fetch_assoc($result);
+
+    if($about){
+        $pathGambar = __DIR__ . '/../../asset/about/' . $about['gambar'];
+        if(!empty($about['gambar']) && file_exists($pathGambar) && is_file($pathGambar)){
+            unlink($pathGambar);
+        }
+    }
+
+    mysqli_query($conn, "DELETE FROM about_section WHERE id = '$idHapus'");
+    return mysqli_affected_rows($conn);
+
 }

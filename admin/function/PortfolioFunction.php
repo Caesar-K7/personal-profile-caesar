@@ -58,7 +58,7 @@ function uploadGambar()
 function update($portfolio)
 {
     global $conn;
-    $id = $portfolio['id'];
+    $id = $_GET['id'];
     $judul = htmlspecialchars($portfolio['judul']);
     $gambarlama = htmlspecialchars($portfolio['gambarlama']);
     $deskripsi = htmlspecialchars($portfolio['deskripsi']);
@@ -69,13 +69,12 @@ function update($portfolio)
         if (!$gambar) {
             return false;
         }
+    }
 
+    $pathGambarLama = __DIR__ . '/../../asset/portfolio/' . $gambarlama;
 
-        $pathGambarLama = __DIR__ . '../asset/portfolio/' . $gambarlama;
-
-        if (FILE_exists($pathGambarLama) && is_file($pathGambarLama)) {
-            unlink($pathGambarLama);
-        }
+    if (file_exists($pathGambarLama) && is_file($pathGambarLama)) {
+        unlink($pathGambarLama);
     }
 
     // query SQL untuk tambah data
@@ -83,5 +82,25 @@ function update($portfolio)
 
     mysqli_query($conn, $query);
 
+    return mysqli_affected_rows($conn);
+}
+
+function delete($id)
+{
+    global $conn;
+    $idHapus = htmlspecialchars($id);
+
+    // Ambil data gambar dari database
+    $result = mysqli_query($conn, "SELECT * FROM portfolio_section WHERE id = '$idHapus'");
+    $portfolio = mysqli_fetch_assoc($result);
+
+    if ($portfolio) {
+        $pathGambar = __DIR__ . '/../../asset/portfolio/' . $portfolio['gambar'];
+        if (!empty($portfolio['gambar']) && file_exists($pathGambar) && is_file($pathGambar)) {
+            unlink($pathGambar);
+        }
+    }
+
+    mysqli_query($conn, "DELETE FROM portfolio_section WHERE id = '$idHapus'");
     return mysqli_affected_rows($conn);
 }

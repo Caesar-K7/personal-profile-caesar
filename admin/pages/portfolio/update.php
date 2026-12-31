@@ -15,7 +15,7 @@
 
         $id = $_GET['id'];
 
-        $ambil = $conn->query("SELECT * FROM about_section WHERE id = $id ");
+        $ambil = $conn->query("SELECT * FROM portfolio_section WHERE id = $id ");
         $data = $ambil->fetch_assoc();
 
         if (isset($_POST['submit'])) {
@@ -42,7 +42,8 @@
                 <label for="judul" class="form-label">Judul</label>
                 <input class="form-control" type="text" name="judul" id="judul" value="<?= $data['judul'] ?>">
             </div>
-            <img src="../asset/about/<?= $data['gambar'] ?>" alt="<?= $data['gambar'] ?>" style="width: 200px; height: auto;">
+            
+            <img src="../asset/portfolio/<?= $data['gambar'] ?>" alt="<?= $data['gambar'] ?>" style="width: 200px; height: auto;">
 
             <div class="col-md-12">
                 <label for="gambar" class="form-label">Gambar About</label>

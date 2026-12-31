@@ -57,7 +57,7 @@ function uploadGambar()
 function update($hero)
 {
     global $conn;
-    $id = $hero['id'];
+    $id = $_GET['id'];
     $nama_lengkap = htmlspecialchars($hero['nama_lengkap']);
     $gambarlama = htmlspecialchars($hero['gambarlama']);
     if ($_FILES['gambar']['error']) {
@@ -67,19 +67,37 @@ function update($hero)
         if (!$gambar) {
             return false;
         }
-    
+        $pathGambarLama = __DIR__ . '../asset/hero/' . $gambarlama;
 
-    $pathGambarLama = __DIR__ . '../asset/hero/' . $gambarlama;
-
-    if(FILE_exists($pathGambarLama) && is_file($pathGambarLama)){
-        unlink($pathGambarLama);
+        if (file_exists($pathGambarLama) && is_file($pathGambarLama)) {
+            unlink($pathGambarLama);
+        }
     }
-}
 
     // query SQL untuk tambah data
     $query = "UPDATE hero_section SET nama_lengkap = '$nama_lengkap', gambar = '$gambar' WHERE id = $id ";
 
     mysqli_query($conn, $query);
 
+    return mysqli_affected_rows($conn);
+}
+
+function delete($id)
+{
+    global $conn;
+    $idHapus = htmlspecialchars($id);
+
+    // Ambil data gambar dari database
+    $result = mysqli_query($conn, "SELECT * FROM hero_section WHERE id = '$idHapus'");
+    $hero = mysqli_fetch_assoc($result);
+
+    if ($hero) {
+        $pathGambar = __DIR__ . '/../../asset/hero/' . $hero['gambar'];
+        if (!empty($hero['gambar']) && file_exists($pathGambar) && is_file($pathGambar)) {
+            unlink($pathGambar);
+        }
+    }
+
+    mysqli_query($conn, "DELETE FROM hero_section WHERE id = '$idHapus'");
     return mysqli_affected_rows($conn);
 }
