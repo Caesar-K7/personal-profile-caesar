@@ -4,11 +4,10 @@
       <span class="page-icon"><i class="bi bi-table" aria-hidden="true"></i></span>
       <div>
         <p class="eyebrow mb-1">Data</p>
-        <h1 class="h3 mb-1">About</h1>
+        <h1 class="h3 mb-1">Contact</h1>
         <p class="text-muted mb-0">Use responsive, searchable tables for operational records.</p>
       </div>
     </div>
-    <a class="btn btn-primary btn-md" href="index.php?page=hero-tambah">Tambah Data</a>
   </div>
 
   <section class="panel">

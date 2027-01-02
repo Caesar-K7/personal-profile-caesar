@@ -1,4 +1,5 @@
 <?php
+require __DIR__ . '/../../admin/function/ContactFunction.php';
 
 if (isset($_POST['submit'])) {
     if (tambah($_POST) > 0) {
@@ -7,9 +8,7 @@ if (isset($_POST['submit'])) {
         document.location.href='index.php#contact';
         </script>";
     } else {
-        echo "<script>
-        alert('Pesan gagal dikirim!');
-        </script>";
+        echo "<script>alert('Pesan gagal dikirim!');</script>";
     }
 }
 ?>
@@ -58,7 +57,7 @@ if (isset($_POST['submit'])) {
             </div>
         </div>
 
-        <form action="visitor/forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="300">
+        <form method="post" class="contact-form" data-aos="fade-up" data-aos-delay="300">
             <div class="row gy-4">
 
                 <div class="col-md-6">
@@ -78,10 +77,6 @@ if (isset($_POST['submit'])) {
                 </div>
 
                 <div class="col-md-12 text-center">
-                    <div class="loading">Loading</div>
-                    <div class="error-message"></div>
-                    <div class="sent-message">Your message has been sent. Thank you!</div>
-
                     <button type="submit" name="submit">Send Message</button>
                 </div>
 

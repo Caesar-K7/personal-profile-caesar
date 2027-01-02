@@ -68,14 +68,16 @@ function update($portfolio)
         $gambar = uploadGambar();
         if (!$gambar) {
             return false;
+
+            $pathGambarLama = __DIR__ . '/../../asset/portfolio/' . $gambarlama;
+
+            if (file_exists($pathGambarLama) && is_file($pathGambarLama)) {
+                unlink($pathGambarLama);
+            }
         }
     }
 
-    $pathGambarLama = __DIR__ . '/../../asset/portfolio/' . $gambarlama;
 
-    if (file_exists($pathGambarLama) && is_file($pathGambarLama)) {
-        unlink($pathGambarLama);
-    }
 
     // query SQL untuk tambah data
     $query = "UPDATE portfolio_section SET judul = '$judul', deskripsi = '$deskripsi', gambar = '$gambar' WHERE id = $id ";
