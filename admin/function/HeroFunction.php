@@ -59,7 +59,7 @@ function update($hero)
     global $conn;
     $id = $_GET['id'];
     $nama_lengkap = htmlspecialchars($hero['nama_lengkap']);
-    $gambarlama = htmlspecialchars($hero['gambarlama']);
+    $gambarlama = trim(htmlspecialchars($hero['gambarlama']));
     if ($_FILES['gambar']['error']) {
         $gambar = $gambarlama;
     } else {

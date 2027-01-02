@@ -38,8 +38,8 @@ if(isset($_POST['hapus'])){
           <tr>
             <th>No</th>
             <th>Judul</th>
-            <th>Deskripsi</th>
             <th>Gambar</th>
+            <th>Deskripsi</th>
             <th class="text-end">Action</th>
           </tr>
         </thead>

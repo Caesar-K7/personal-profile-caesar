@@ -1,3 +1,18 @@
+<?php
+
+if (isset($_POST['submit'])) {
+    if (tambah($_POST) > 0) {
+        echo "<script>
+        alert('Pesan berhasil dikirim!');
+        document.location.href='index.php#contact';
+        </script>";
+    } else {
+        echo "<script>
+        alert('Pesan gagal dikirim!');
+        </script>";
+    }
+}
+?>
 <section id="contact" class="contact section">
 
     <!-- Section Title -->
@@ -43,7 +58,7 @@
             </div>
         </div>
 
-        <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="300">
+        <form action="visitor/forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="300">
             <div class="row gy-4">
 
                 <div class="col-md-6">
@@ -67,7 +82,7 @@
                     <div class="error-message"></div>
                     <div class="sent-message">Your message has been sent. Thank you!</div>
 
-                    <button type="submit">Send Message</button>
+                    <button type="submit" name="submit">Send Message</button>
                 </div>
 
             </div>

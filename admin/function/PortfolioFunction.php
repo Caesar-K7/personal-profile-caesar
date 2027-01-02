@@ -60,7 +60,7 @@ function update($portfolio)
     global $conn;
     $id = $_GET['id'];
     $judul = htmlspecialchars($portfolio['judul']);
-    $gambarlama = htmlspecialchars($portfolio['gambarlama']);
+    $gambarlama = trim(htmlspecialchars($portfolio['gambarlama']));
     $deskripsi = htmlspecialchars($portfolio['deskripsi']);
     if ($_FILES['gambar']['error']) {
         $gambar = $gambarlama;

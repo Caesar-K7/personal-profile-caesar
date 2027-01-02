@@ -30,7 +30,18 @@
           </tr>
         </thead>
         <tbody>
-
+          <?php
+          $i = 1;
+          $data = mysqli_query($conn, "SELECT * FROM contact_message ORDER BY id DESC");
+          while ($row = mysqli_fetch_assoc($data)) : ?>
+            <tr>
+              <td><?= $i++ ?></td>
+              <td><?= $row['nama'] ?></td>
+              <td><?= $row['email'] ?></td>
+              <td><?= $row['subjek'] ?></td>
+              <td><?= $row['pesan'] ?></td>
+            </tr>
+          <?php endwhile; ?>
         </tbody>
       </table>
     </div>

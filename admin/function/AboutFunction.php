@@ -60,8 +60,8 @@ function update($about)
     global $conn;
     $id = $_GET['id'];
     $judul = htmlspecialchars($about['judul']);
-    $gambarlama = htmlspecialchars($about['gambarlama']);
-    $deskripsi = htmlspecialchars($about['$deskripsi']);
+    $gambarlama = trim(htmlspecialchars($about['gambarlama']));
+    $deskripsi = htmlspecialchars($about['deskripsi']);
     if ($_FILES['gambar']['error']) {
         $gambar = $gambarlama;
     } else {

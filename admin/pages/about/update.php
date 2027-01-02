@@ -47,9 +47,10 @@
                 <label for="gambar" class="form-label">Gambar About</label>
                 <input class="form-control" type="file" name="gambar" id="gambar" value="<?= $data['gambar'] ?>">
             </div>
-            <div class="col-md-12">
+            <div class="col-12">
                 <label for="deskripsi" class="form-label">Deskripsi</label>
-                <input class="form-control" type="text" name="deskripsi" id="deskripsi" value="<?= $data['deskripsi'] ?>">
+                <textarea class="form-control" name="deskripsi" id="deskripsi" rows="4" required><?= $data['deskripsi'] ?></textarea>
+                <div class="invalid-feedback">Deskripsi wajib diinput.</div>
             </div>
         </div>
         <div class="d-flex justify-content-end mt-4">

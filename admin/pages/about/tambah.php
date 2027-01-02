@@ -11,8 +11,8 @@
     <a class="btn btn-primary btn-md" href="index.php?page=about">Kembali</a>
   </div>
 
-  <?php 
-    require 'function/AboutFunction.php';
+  <?php
+  require 'function/AboutFunction.php';
 
   if (isset($_POST['submit'])) {
     if (tambah($_POST) > 0) {
@@ -26,7 +26,7 @@
       </script>";
     }
   }
-  
+
   ?>
   <form action="" method="post" class="panel needs-validation" enctype="multipart/form-data">
     <div class="row g-3">
@@ -40,9 +40,9 @@
         <input class="form-control" type="file" name="gambar" id="gambar" required>
         <div class="invalid-feedback">Gambar wajib diinput.</div>
       </div>
-      <div class="col-md-12">
+      <div class="col-12">
         <label for="deskripsi" class="form-label">Deskripsi</label>
-        <input class="form-control" type="text" name="deskripsi" id="deskripsi" required>
+        <textarea class="form-control" name="deskripsi" id="deskripsi" rows="4" required></textarea>
         <div class="invalid-feedback">Deskripsi wajib diinput.</div>
       </div>
     </div>

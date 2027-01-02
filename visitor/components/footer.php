@@ -6,10 +6,8 @@
                     Reserved</span></p>
         </div>
         <div class="social-links d-flex justify-content-center">
-            <a href=""><i class="bi bi-twitter-x"></i></a>
-            <a href=""><i class="bi bi-facebook"></i></a>
-            <a href=""><i class="bi bi-instagram"></i></a>
-            <a href=""><i class="bi bi-linkedin"></i></a>
+            <a href="https://www.instagram.com/obsclairity"><i class="bi bi-instagram"></i></a>
+            <a href="https://github.com/Caesar-K7"><i class="bi bi-github"></i></a>
         </div>
         <div class="credits">
             <!-- All the links in the footer should remain intact. -->
