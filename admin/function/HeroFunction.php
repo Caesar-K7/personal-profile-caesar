@@ -67,7 +67,7 @@ function update($hero)
         if (!$gambar) {
             return false;
         }
-        $pathGambarLama = __DIR__ . '../asset/hero/' . $gambarlama;
+        $pathGambarLama = __DIR__ . '/../../asset/hero/' . $gambarlama;
 
         if (file_exists($pathGambarLama) && is_file($pathGambarLama)) {
             unlink($pathGambarLama);

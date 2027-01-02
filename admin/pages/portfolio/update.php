@@ -32,6 +32,8 @@
         }
         ?>
         <form action="" method="post" class="panel needs-validation" enctype="multipart/form-data" novalidate>
+            <input type="hidden" name="id" value="<?= $data['id'] ?>">
+            <input type="hidden" name="gambarlama" value=" <?= $data['gambar'] ?>">
             <div class="panel-header">
                 <div>
                     <h2 class="h5 mb-1 section-title"><i class="bi bi-ui-checks-grid" aria-hidden="true"></i><span>Form Portofolio</span></h2>
@@ -42,7 +44,7 @@
                 <label for="judul" class="form-label">Judul</label>
                 <input class="form-control" type="text" name="judul" id="judul" value="<?= $data['judul'] ?>">
             </div>
-            
+
             <img src="../asset/portfolio/<?= $data['gambar'] ?>" alt="<?= $data['gambar'] ?>" style="width: 200px; height: auto;">
 
             <div class="col-md-12">

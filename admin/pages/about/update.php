@@ -11,35 +11,37 @@
         <a class="btn btn-primary btn-md" href="index.php?page=about">Kembali</a>
     </div>
 
-  <?php
-  require 'function/AboutFunction.php';
+    <?php
+    require 'function/AboutFunction.php';
 
-  $id = $_GET['id'];
+    $id = $_GET['id'];
 
-  $ambil = $conn->query("SELECT * FROM about_section WHERE id = $id ");
-  $data = $ambil->fetch_assoc();
+    $ambil = $conn->query("SELECT * FROM about_section WHERE id = $id ");
+    $data = $ambil->fetch_assoc();
 
-  if (isset($_POST['submit'])) {
-    if (update($_POST) > 0) {
-      echo "<script>
+    if (isset($_POST['submit'])) {
+        if (update($_POST) > 0) {
+            echo "<script>
       alert('Data berhasil diupdate!');
       document.location.href='index.php?page=about';
       </script>";
-    } else {
-      echo "<script>
+        } else {
+            echo "<script>
             alert('Data gagal diupdate!');
       </script>";
+        }
     }
-  }
-  ?>
+    ?>
 
     <form action="" method="post" class="panel needs-validation" enctype="multipart/form-data">
+        <input type="hidden" name="id" value="<?= $data['id'] ?>">
+        <input type="hidden" name="gambarlama" value=" <?= $data['gambar'] ?>">
         <div class="row g-3">
             <div class="col-md-12">
                 <label for="judul" class="form-label">Judul</label>
                 <input class="form-control" type="text" name="judul" id="judul" value="<?= $data['judul'] ?>">
             </div>
-                  <img src="../asset/about/<?= $data['gambar'] ?>" alt="<?= $data['gambar'] ?>" style="width: 200px; height: auto;">
+            <img src="../asset/about/<?= $data['gambar'] ?>" alt="<?= $data['gambar'] ?>" style="width: 200px; height: auto;">
 
             <div class="col-md-12">
                 <label for="gambar" class="form-label">Gambar About</label>

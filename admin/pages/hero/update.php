@@ -35,7 +35,7 @@
 
   <form action="" method="post" class="panel needs-validation" enctype="multipart/form-data">
     <input type="hidden" name="id" value="<?= $data['id'] ?>">
-    <input type="hidden" name="gambarlama" value=" <?= $data['gambar'] ?>">
+    <input type="hidden" name="gambarlama" value=" <?= $data['gambar']?>">
     <div class="row g-3">
       <div class="col-md-12">
         <label for="nama_lengkap" class="form-label">Nama Lengkap</label>

@@ -61,7 +61,7 @@ function update($about)
     $id = $_GET['id'];
     $judul = htmlspecialchars($about['judul']);
     $gambarlama = htmlspecialchars($about['gambarlama']);
-    $deskripsi = htmlspecialchars($about['des$deskripsi']);
+    $deskripsi = htmlspecialchars($about['$deskripsi']);
     if ($_FILES['gambar']['error']) {
         $gambar = $gambarlama;
     } else {

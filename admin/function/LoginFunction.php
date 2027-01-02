@@ -14,7 +14,7 @@ if($_SERVER['REQUEST_METHOD'] === 'POST'){
         $user = $result->fetch_assoc();
 
         // lakukan pengecekan password user yang dimasukan
-        if(password_verify($password, $user['password']));{
+        if(password_verify($password, $user['password'])){
             $_SESSION['id'] = $user['id'];
             $_SESSION['username'] = $user['username'];
             $_SESSION['email'] = $user['email'];
