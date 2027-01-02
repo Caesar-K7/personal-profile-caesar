@@ -1,4 +1,13 @@
-<?php include 'database/connection.php' ?>
+<?php
+  session_start();
+
+// Proteksi halan jika sudah login maka tidak bisa kembali ke halaman login lagi
+if (!isset($_SESSION['login'])) {
+  header("Location:pages/login");
+  exit();
+}
+include 'database/connection.php';
+?>
 <!DOCTYPE html>
 <html lang="en">
 <!-- partial head -->
@@ -37,6 +46,24 @@
             break;
           case 'about-update':
             include 'pages/about/update.php';
+            break;
+          case 'education':
+            include 'pages/education/education.php';
+            break;
+          case 'education-tambah':
+            include 'pages/education/tambah.php';
+            break;
+          case 'education-update':
+            include 'pages/education/update.php';
+            break;
+          case 'experience':
+            include 'pages/experience/experience.php';
+            break;
+          case 'experience-tambah':
+            include 'pages/experience/tambah.php';
+            break;
+          case 'experience-update':
+            include 'pages/experience/update.php';
             break;
           case 'portfolio':
             include 'pages/portfolio/portfolio.php';

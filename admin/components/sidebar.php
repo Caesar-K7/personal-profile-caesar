@@ -23,6 +23,14 @@
                <span class="nav-icon"><i class="bi bi-person-plus"></i></span>
                <span class="nav-text">Hero</span>
            </a>
+           <a class="nav-link" href="index.php?page=education" aria-current="page">
+               <span class="nav-icon"><i class="bi bi-person-plus"></i></span>
+               <span class="nav-text">Education</span>
+           </a>
+           <a class="nav-link" href="index.php?page=experience" aria-current="page">
+               <span class="nav-icon"><i class="bi bi-person-plus"></i></span>
+               <span class="nav-text">Experience</span>
+           </a>
            <a class="nav-link" href="index.php?page=portfolio" aria-current="page">
                <span class="nav-icon"><i class="bi bi-person-badge"></i></span>
                <span class="nav-text">Portfolio</span>
