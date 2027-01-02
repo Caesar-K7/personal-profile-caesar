@@ -69,11 +69,12 @@ function update($portfolio)
         if (!$gambar) {
             return false;
 
-            $pathGambarLama = __DIR__ . '/../../asset/portfolio/' . $gambarlama;
+           
+            }
+             $pathGambarLama = __DIR__ . '/../../asset/portfolio/' . $gambarlama;
 
             if (file_exists($pathGambarLama) && is_file($pathGambarLama)) {
                 unlink($pathGambarLama);
-            }
         }
     }
 
